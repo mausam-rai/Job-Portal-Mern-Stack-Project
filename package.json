@@ -1,0 +1,39 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Job Portal Backend with Node js, express, mongoo Db",
+  "keywords": [
+    "Mern",
+    "Stack",
+    "Node",
+    "Js",
+    "Mongo",
+    "Db",
+    "Express",
+    "React.js"
+  ],
+  "homepage": "https://github.com/mausam-rai/Job-Portal-Mern-Stack-Project#readme",
+  "bugs": {
+    "url": "https://github.com/mausam-rai/Job-Portal-Mern-Stack-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mausam-rai/Job-Portal-Mern-Stack-Project.git"
+  },
+  "license": "ISC",
+  "author": "Mausam Rai",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3",
+    "nodemon": "^3.1.10"
+  }
+}
